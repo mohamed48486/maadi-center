@@ -143,13 +143,13 @@ h2{
     font-weight:bold;
     font-size:18px;
 }
-.insta-link{
-    color:#E1306C;
+.linkedin-link{
+    color:#0A66C2;
     text-decoration:none;
     font-weight:bold;
     margin-right:10px;
 }
 
-.insta-link:hover{
-    color:#ff5c93;
+.linkedin-link:hover{
+    color:#2d7dd2;
 }
